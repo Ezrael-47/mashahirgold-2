@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171711">
+  <title>مشاهیر گلد | طلا، با نگاهی تازه</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="topline">
+    <span>مشاهیر گلد · اهواز، گلستان</span>
+    <span id="persian-clock">در حال دریافت زمان...</span>
+  </div>
+
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="صفحه اصلی مشاهیر گلد">
+      <span class="brand-mark">م</span>
+      <span>مشاهیر<span class="brand-light">گلد</span></span>
+    </a>
+
+    <nav class="nav-links" aria-label="منوی اصلی">
+      <a href="#collection">کالکشن</a>
+      <a href="#about">درباره ما</a>
+      <a href="#visit">نشانی فروشگاه</a>
+    </nav>
+
+    <a class="header-link" href="https://www.instagram.com/mashahirgold/"
+       target="_blank" rel="noopener noreferrer">اینستاگرام ↗</a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">طلا، با نگاهی تازه</p>
+        <h1>جزئیاتی که<br><span>می‌درخشند.</span></h1>
+        <p class="hero-description">
+          انتخابی برای روزهای معمولی و لحظه‌های به‌یادماندنی؛
+          با سلیقه‌ی شما، در مشاهیر گلد.
+        </p>
+        <a class="button button-gold" href="#collection">دیدن کالکشن <span>←</span></a>
+
+        <div class="gold-note">
+          <span class="note-icon">✳</span>
+          <div>
+            <small>یک نکته‌ی کوتاه درباره‌ی طلا</small>
+            <p id="gold-fact">در حال انتخاب یک نکته...</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <img src="images/hero-jewelry.jpg" alt="چیدمان زیورآلات طلا"
+             onerror="this.style.display='none'">
+        <div class="hero-stamp">M<br><small>GOLD</small></div>
+        <span class="image-caption">کالکشن تازه · مشاهیر گلد</span>
+      </div>
+      <div class="hero-index">01 / 03</div>
+    </section>
+
+    <section class="collection section-wrap" id="collection">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">انتخاب شما، امضای شما</p>
+          <h2>کالکشن مشاهیر</h2>
+        </div>
+        <p class="section-side-note">برای هر سلیقه، یک درخشش تازه.</p>
+      </div>
+
+      <div class="collection-tools">
+        <div class="filters" aria-label="دسته‌بندی محصولات">
+          <button class="filter active" data-category="همه">همه</button>
+          <button class="filter" data-category="انگشتر">انگشتر</button>
+          <button class="filter" data-category="گردنبند">گردنبند</button>
+          <button class="filter" data-category="دستبند">دستبند</button>
+          <button class="filter" data-category="گوشواره">گوشواره</button>
+        </div>
+        <label class="search-box">
+          <span aria-hidden="true">⌕</span>
+          <input id="search-input" type="search" placeholder="جست‌وجوی محصول..."
+                 aria-label="جست‌وجوی محصول">
+        </label>
+      </div>
+
+      <div class="product-grid" id="product-grid"></div>
+      <p class="empty-message" id="empty-message" hidden>محصولی با این مشخصات پیدا نشد.</p>
+    </section>
+
+    <section class="manifesto" id="about">
+      <div class="manifesto-number">MG — 01</div>
+      <div>
+        <p class="eyebrow">درباره‌ی مشاهیر</p>
+        <h2>زیبایی، در انتخابی‌ست<br>که شبیه خودتان باشد.</h2>
+      </div>
+      <p class="manifesto-text">
+        در مشاهیر گلد، هر قطعه فرصتی‌ست برای بیان سلیقه‌ی شخصی شما.
+        به فروشگاه ما در اهواز سر بزنید و از نزدیک انتخاب کنید.
+      </p>
+    </section>
+
+    <section class="visit section-wrap" id="visit">
+      <div class="visit-copy">
+        <p class="eyebrow">از نزدیک ببینید</p>
+        <h2>در اهواز،<br>منتظرتان هستیم.</h2>
+        <p>اهواز، گلستان، نبش خیابان دی</p>
+        <a class="text-link" href="https://www.google.com/maps/search/?api=1&query=Ahvaz%20Golestan%20Dey%20Street"
+           target="_blank" rel="noopener noreferrer">مسیریابی در نقشه <span>↗</span></a>
+        <a class="instagram-link" href="https://www.instagram.com/mashahirgold/"
+           target="_blank" rel="noopener noreferrer">اینستاگرام: @mashahirgold ↗</a>
+      </div>
+      <div class="map-frame">
+        <iframe
+          title="نقشه‌ی محدوده‌ی فروشگاه مشاهیر گلد در اهواز"
+          src="https://www.google.com/maps?q=Ahvaz%20Golestan%20Dey%20Street&output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand" href="#"><span class="brand-mark">م</span><span>مشاهیر<span class="brand-light">گلد</span></span></a>
+    <p>درخشش، به سبک شما.</p>
+    <span>اهواز · گلستان</span>
+  </footer>
+</body>
+</html>
